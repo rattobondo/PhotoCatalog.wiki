@@ -5,7 +5,8 @@ This is the solution.
 ## Functions
 ### Photos
 The Photo.
-Exif Data, name or renaming, listing, previews
+Exif Data, name or renaming, listing, previews..
+Go to the [page](https://github.com/rattobondo/PhotoCatalog/wiki/Photos)
 ### Albums
 The Prom, the last trip, a concert.
 Where it was? When? How many pictures did you take?
